@@ -1652,6 +1652,10 @@
       "at": "2026-12-11T01:42:48Z",
       "sha": "e95911d"
     },
+    "roman-lmc-grism-emission-line-search-limits": {
+      "at": "2026-12-12T13:57:09Z",
+      "sha": "a68ad36"
+    },
     "roman-lmc-short-period-variable-candidates": {
       "at": "2026-12-11T23:32:04Z",
       "sha": "3fcfac3"
