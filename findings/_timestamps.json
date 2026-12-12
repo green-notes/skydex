@@ -1664,6 +1664,10 @@
       "at": "2026-12-11T23:19:33Z",
       "sha": "06e92f4"
     },
+    "roman-kepler-transit-recovery-exomoon-limits": {
+      "at": "2026-12-12T14:55:25Z",
+      "sha": "140d0c2"
+    },
     "roman-lensed-quasar-image-search-limits": {
       "at": "2026-12-12T12:02:35Z",
       "sha": "024f033"
