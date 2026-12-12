@@ -3250,6 +3250,10 @@
       "at": "2026-12-12T05:56:49Z",
       "sha": "36bf7f0"
     },
+    "roman-commissioning-gravitational-arc-search-limits/fa3128-1-bcg-strand-assessment": {
+      "at": "2026-12-12T15:12:01Z",
+      "sha": "0ee0c61"
+    },
     "roman-commissioning-tde-search-null/artefact-tests-and-9166": {
       "at": "2026-12-12T15:10:12Z",
       "sha": "b5c5b74"
@@ -3614,6 +3618,10 @@
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp"
+    ],
+    "roman-commissioning-gravitational-arc-search-limits/fa3128-1-bcg-strand-assessment": [
+      "findings/followups/roman-commissioning-gravitational-arc-search-limits/assets/fa3128-1-bcg-strand-assessment/five_filters.webp",
+      "findings/followups/roman-commissioning-gravitational-arc-search-limits/assets/fa3128-1-bcg-strand-assessment/polar_f158.webp"
     ],
     "roman-commissioning-tde-search-null/artefact-tests-and-9166": [
       "findings/followups/roman-commissioning-tde-search-null/assets/artefact-tests-and-9166/pixel_frames.webp"
