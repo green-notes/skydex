@@ -3326,6 +3326,10 @@
       "at": "2026-12-12T05:59:52Z",
       "sha": "195d3fa"
     },
+    "roman-m13-short-brightening-event-null/leftover-lists-examined": {
+      "at": "2026-12-12T15:05:24Z",
+      "sha": "868e742"
+    },
     "roman-white-dwarf-infrared-excess-search/companion-tests": {
       "at": "2026-12-12T09:24:27Z",
       "sha": "6b1ed90"
@@ -3618,6 +3622,9 @@
     ],
     "roman-j052226-692032-hour-long-brightening/second-search-moving-object-test": [
       "findings/followups/roman-j052226-692032-hour-long-brightening/assets/second-search-moving-object-test/halfshift_wfi04_d1_46793.png"
+    ],
+    "roman-m13-short-brightening-event-null/leftover-lists-examined": [
+      "findings/followups/roman-m13-short-brightening-event-null/assets/leftover-lists-examined/leftover_lists.webp"
     ],
     "roman-white-dwarf-infrared-excess-search/companion-tests": [
       "findings/followups/roman-white-dwarf-infrared-excess-search/assets/companion-tests/j1701_tests.webp"
