@@ -932,6 +932,10 @@
       "at": "2026-12-11T20:36:54Z",
       "sha": "c66612b"
     },
+    "gaia-dr4-sb1-impossible-orbits": {
+      "at": "2026-12-12T13:47:37Z",
+      "sha": "0cc6a46"
+    },
     "gaia-dr4-sb2-heartbeats": {
       "at": "2026-12-11T05:06:49Z",
       "sha": "922e16d"
